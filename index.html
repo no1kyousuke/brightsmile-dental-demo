@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightSmile Dental Clinic — Austin, TX | Same-Day Emergency & Cosmetic Dentistry</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --accent: #10b981;
+      --accent-dark: #059669;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 17, 32, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1140px; margin: 0 auto; padding: 16px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-block; background: var(--accent); color: #052e16;
+      font-weight: 700; padding: 12px 24px; border-radius: 10px;
+      text-decoration: none; border: none; cursor: pointer; font-size: 0.98rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { background: #34d399; transform: translateY(-1px); }
+    .hero {
+      max-width: 1140px; margin: 0 auto; padding: 80px 24px 64px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+    }
+    .badge {
+      display: inline-block; background: rgba(16, 185, 129, 0.14); color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 3.1rem; line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 20px; }
+    .hero p { color: var(--muted); font-size: 1.12rem; margin-bottom: 28px; }
+    .stats { display: flex; gap: 32px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .stat strong { display: block; font-size: 1.5rem; color: var(--text); }
+    .stat span { color: var(--muted); font-size: 0.85rem; }
+    .form-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      padding: 32px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .form-card h2 { font-size: 1.4rem; margin-bottom: 6px; }
+    .form-card .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.85rem; color: #cbd5e1; margin-bottom: 6px; }
+    .field input, .field textarea {
+      width: 100%; background: #0f172a; border: 1px solid #334155; color: var(--text);
+      border-radius: 10px; padding: 12px 14px; font-size: 0.95rem; font-family: inherit;
+    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
+    .status { margin-top: 12px; font-size: 0.9rem; min-height: 22px; }
+    section { max-width: 1140px; margin: 0 auto; padding: 64px 24px; }
+    .sec-title { text-align: center; font-size: 2rem; margin-bottom: 12px; }
+    .sec-sub { text-align: center; color: var(--muted); margin-bottom: 40px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; color: #e2e8f0; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .price { font-size: 1.6rem; font-weight: 800; color: var(--accent); margin: 14px 0 8px; }
+    footer {
+      border-top: 1px solid var(--border); text-align: center; padding: 32px 24px;
+      color: var(--muted); font-size: 0.9rem; margin-top: 40px;
+    }
+    @media (max-width: 860px) {
+      .hero, .grid-3 { grid-template-columns: 1fr; }
+      h1 { font-size: 2.3rem; }
+      .nav-links a:not(.btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">Bright<span>Smile</span> Dental</div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#book" class="btn">Book Visit</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="badge">★ 4.9 Rated in Austin, TX • Same-Day Emergency Slots</span>
+        <h1>Modern Dentistry Without the Waiting Room Stress.</h1>
+        <p>From gentle cleanings and Invisalign to same-day emergency tooth repair, our Austin team combines pain-free care with instant online booking and 24/7 AI confirmation.</p>
+        <a href="#book" class="btn">Reserve Your Appointment →</a>
+        <div class="stats">
+          <div class="stat"><strong>4,800+</strong><span>Happy Austin Patients</span></div>
+          <div class="stat"><strong>&lt; 60 sec</strong><span>Instant AI Confirmation</span></div>
+          <div class="stat"><strong>4.9 / 5.0</strong><span>Google Reviews</span></div>
+        </div>
+      </div>
+
+      <div class="form-card" id="book">
+        <h2>Request an Appointment</h2>
+        <p class="sub">Powered by live n8n AI automation — instant confirmation to your inbox.</p>
+        <form id="leadForm">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" required placeholder="e.g., Sarah Jenkins" />
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="company">Visit Type / Clinic Location</label>
+            <input id="company" name="company" value="BrightSmile Dental — Austin Downtown" />
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="3" required placeholder="Cleaning, whitening, chipped tooth emergency, preferred day..."></textarea>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Get Instant Confirmation</button>
+          <div id="status" class="status"></div>
+        </form>
+      </div>
+    </div>
+
+    <section id="services">
+      <h2 class="sec-title">Transparent Care & Pricing</h2>
+      <p class="sec-sub">No surprise bills. All major PPO dental insurances accepted.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Preventive Cleaning & X-Ray</h3>
+          <div class="price">$129</div>
+          <p>Comprehensive exam, digital low-radiation X-rays, and gentle ultrasonic polishing in 45 minutes.</p>
+        </div>
+        <div class="card">
+          <h3>Same-Day Emergency Repair</h3>
+          <div class="price">$195</div>
+          <p>Chipped tooth, sudden pain, or lost crown? Reserved daily emergency slots with immediate relief.</p>
+        </div>
+        <div class="card">
+          <h3>Invisalign & Whitening</h3>
+          <div class="price">0% APR</div>
+          <p>3D digital smile scan with flexible monthly financing and in-office whitening packages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <h2 class="sec-title">Loved by Local Patients</h2>
+      <p class="sec-sub">Real feedback from families across Austin, TX.</p>
+      <div class="grid-3">
+        <div class="card">
+          <p>"I chipped my front tooth at 8 PM and booked online. Got an instant email confirmation and was fixed by 10:30 AM the next morning!"</p>
+          <p style="margin-top:12px;color:#e2e8f0;font-weight:600;">— Michael B., Austin</p>
+        </div>
+        <div class="card">
+          <p>"Cleanest clinic I've ever visited. Zero waiting time, transparent pricing, and super gentle hygienists."</p>
+          <p style="margin-top:12px;color:#e2e8f0;font-weight:600;">— Emily R., Round Rock</p>
+        </div>
+        <div class="card">
+          <p>"Booking took 30 seconds and their team confirmed immediately. Best dental experience in Texas."</p>
+          <p style="margin-top:12px;color:#e2e8f0;font-weight:600;">— David K., South Congress</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 BrightSmile Dental Clinic (Austin, TX) • Demo Landing Page + Live n8n AI Integration by Shaohan Y.
+  </footer>
+
+  <script>
+    const WEBHOOK_URL = "https://yan008650.app.n8n.cloud/webhook/f60859a5-d3db-4578-b550-47be944ba711";
+    document.getElementById("leadForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const statusEl = document.getElementById("status");
+      statusEl.style.color = "#94a3b8";
+      statusEl.textContent = "Submitting to AI intake workflow...";
+      const payload = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        company: document.getElementById("company").value.trim(),
+        message: document.getElementById("message").value.trim(),
+      };
+      try {
+        const res = await fetch(WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        statusEl.style.color = "#34d399";
+        statusEl.textContent = "✓ Request received! Check your inbox for an instant AI confirmation.";
+        e.target.reset();
+      } catch (err) {
+        statusEl.style.color = "#f87171";
+        statusEl.textContent = "Could not connect to webhook (" + err.message + ").";
+      }
+    });
+  </script>
+</body>
+</html>
